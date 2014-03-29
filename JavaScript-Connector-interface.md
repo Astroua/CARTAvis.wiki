@@ -254,5 +254,5 @@ IView.server2local = function( coordinate) {};
  * 
  * callback( reason:int, params:Object) 
  */ 
-IConnector.addViewCallback = function( callback) {}; 
+IView.addViewCallback = function( callback) {}; 
 ```
