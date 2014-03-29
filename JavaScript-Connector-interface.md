@@ -179,7 +179,7 @@ SharedVar.destroy = function() {};
 IConnector.sendCommand = function( cmd, params, callback) {}; 
  
 /**
- * Associates an html element as an output device for the given view. As a result of this
+ * Associates a div element as an 'output device' for the given view. As a result of this
  * operation, additional html content will be inserted into the div.
  * @param divElement is an existing div. It will server as a container for implementation
  *          specific html content.
