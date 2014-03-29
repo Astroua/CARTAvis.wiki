@@ -178,24 +178,15 @@ SharedVar.destroy = function() {};
  */ 
 IConnector.sendCommand = function( cmd, params, callback) {}; 
  
-/** 
- * Returns a description on how to create an html element that the connector supports as 
- * an output device for rendering graphics. 
- * 
- * Returned value: 
- * { 
- *     type: String (e.g. "img" or "canvas") 
- * } 
- */ 
-IConnector.getViewElementInfo = function() {}; 
- 
-/** 
- * Associates an html element as an output device for the given view. 
- * @param element 
- * @param viewName 
- * @returns {IView} instance of view 
- */ 
-IConnector.registerViewElement = function( element, viewName) {}; 
+/**
+ * Associates an html element as an output device for the given view. As a result of this
+ * operation, additional html content will be inserted into the div.
+ * @param divElement is an existing div. It will server as a container for implementation
+ *          specific html content.
+ * @param viewName the name of the view to match server side
+ * @returns {IView} instance of view
+ */
+IConnector.registerViewElement = function( divElement, viewName) {};
  
 /** 
  * View interface. Instance returned by IConnector.registerViewElement 
