@@ -1,3 +1,5 @@
-Welcome to the ALMAvis wiki!
+Welcome to the CARTAvis wiki!
 
 [[JavaScript Connector interface]]
+
+[[Build Instructions]]
