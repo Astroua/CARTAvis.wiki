@@ -1,8 +1,11 @@
 Some notes on building CARTA
 
+[I'm an inline-style link](https://www.google.com)
+
 Pre-requisites:
 
 * [[casacore]][casacore-install]
+* [I'm an inline-style link](https://www.google.com)
 * qooxdoo
 * qt
 * g++
