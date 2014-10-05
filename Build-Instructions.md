@@ -6,6 +6,7 @@ Pre-requisites:
 
 * [[casacore]][casacore-install]
 * [I'm an inline-style link](https://www.google.com)
+* [I'm a reference-style link]([Arbitrary case-insensitive reference text])
 * qooxdoo
 * qt
 * g++
