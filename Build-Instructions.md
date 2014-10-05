@@ -2,7 +2,7 @@ Some notes on building CARTA
 
 Pre-requisites:
 
-* [casacore][casacore-install]
+* [[casacore]][casacore-install]
 * qooxdoo
 * qt
 * g++
