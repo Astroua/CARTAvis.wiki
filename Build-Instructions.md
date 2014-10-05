@@ -1,10 +1,8 @@
 Some notes on building CARTA
 
-[I'm an inline-style link](https://www.google.com)
-
 Pre-requisites:
 
-* [[casacore]][casacore-install]
+* [[casacore]][CasaCore Installation Notes]
 * [I'm an inline-style link](https://www.google.com)
 * [I'm a reference-style link]([Arbitrary case-insensitive reference text])
 * qooxdoo
