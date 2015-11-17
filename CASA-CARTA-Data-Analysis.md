@@ -8,5 +8,6 @@ Here's a sample GUI installation using the less-ideal case of text return into C
 ![](https://github.com/low-sky/carta_script/blob/master/images/ImstatLink.png)
 
 _Case 2: Image statistics on an ROI_
+
 Same as above except a user selects a region of interest in the CARTA viewer that defines a `region` and passes that region into CASA's `imstat` command.
 
