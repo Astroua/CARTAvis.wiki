@@ -1,5 +1,7 @@
 Welcome to the CARTAvis wiki!
 
+Right now this is a collection of random links. We'll organize these in the future.
+
 [[Build Instructions]]
 
 [[CASA CARTA Data Analysis]]
