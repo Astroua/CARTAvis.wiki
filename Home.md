@@ -11,3 +11,5 @@ Right now this is a collection of random links. We'll organize these in the futu
 [Binaries](http://carta-develop.ddns.net/)
 
 [[JavaScript Connector interface]]
+
+[[Building release mode - Pavol branch]]
