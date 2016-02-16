@@ -20,6 +20,8 @@
 
 ## v0.7
 *  ROIs
+   *  Parser of CASA and ds9 regions
+   *  GUI interactions with regions
 *  Asynchronous histogram
 
 ## v0.8
