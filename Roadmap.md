@@ -11,6 +11,7 @@
 *  Qt save features to grab PDF / PNG
 *  CASA build integration
 *  `cartaview` CASA task finalization
+*  UI pass
 
 ## v0.7
 *  Image display features for images without the same coordinate class.  
