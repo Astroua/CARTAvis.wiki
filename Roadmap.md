@@ -25,7 +25,7 @@
 *  Asynchronous histogram
 
 ## v0.8
-*  Image display features for images without the same coordinate class.  
+*  Image display features for images without the same coordinate grids.  
 *  Prototype `aplpy` deployment.
 
 ## v1.0 
