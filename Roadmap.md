@@ -1,0 +1,20 @@
+
+## v0.6
+
+*  Current state of `susan` branch gets merged in.
+
+## v0.6.1
+*  Profile UI pass
+*  Stability and performance pass
+
+## v0.6.2 
+*  Qt save features to grab PDF / PNG
+
+## v0.7
+*  Image display features for images without the same coordinate class.  
+*  Prototype `aplpy` deployment.
+
+## v1.0 
+
+## v1.1
+*  Abstraction of the export for different data types into a meta 
