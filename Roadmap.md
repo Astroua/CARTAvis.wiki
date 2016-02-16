@@ -6,14 +6,24 @@
 ## v0.6.1
 *  Profile UI pass
 *  Stability and performance pass
+    *  RAM = 3x image size?
+*  Big data load
+    *  Histogram defaults
 
 ## v0.6.2 
 *  Qt save features to grab PDF / PNG
 *  CASA build integration
 *  `cartaview` CASA task finalization
 *  UI pass
+*  Code review process hands off to CASA project
+*  Big data load (3x image size).  
+
 
 ## v0.7
+*  ROIs
+*  Asynchronous histogram
+
+## v0.8
 *  Image display features for images without the same coordinate class.  
 *  Prototype `aplpy` deployment.
 
