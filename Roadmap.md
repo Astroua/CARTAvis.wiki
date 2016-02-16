@@ -7,6 +7,7 @@
 *  Profile UI pass
 *  Stability and performance pass
     *  RAM = 3x image size?
+    *  Max simultaneous user load review and impact
 *  Big data load
     *  Histogram defaults
 
