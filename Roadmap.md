@@ -16,7 +16,6 @@
 *  `cartaview` CASA task finalization
 *  UI pass
 *  Code review process hands off to CASA project
-*  Big data load (3x image size).  
 
 
 ## v0.7
@@ -28,7 +27,7 @@
 *  Prototype `aplpy` deployment.
 
 ## v1.0 
-*  Performance pass of v0.7 and handoff to NRAO.
+*  Performance pass of v0.8 and handoff to NRAO.
 
 ## v1.1
 *  Abstraction of the export for different data types into a meta 
