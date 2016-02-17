@@ -34,4 +34,5 @@
 *  Performance pass of v0.8 and handoff to NRAO.
 
 ## v1.1
-*  Abstraction of the export for different data types into a meta 
+*  Abstraction of the export for different data types into a metapackage
+*  PV slicing
