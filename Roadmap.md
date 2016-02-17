@@ -24,6 +24,7 @@
    *  Parser of CASA and ds9 regions
    *  GUI interactions with regions
 *  Asynchronous histogram
+*  Profile fitting
 
 ## v0.8
 *  Image display features for images without the same coordinate grids.  
